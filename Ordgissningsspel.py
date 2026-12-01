@@ -29,14 +29,14 @@ while spela_igen == "ja":   # skapar en loop där man kan spela igen så länge 
     dolt_ord = ["*"] * len(hemligt_ord)  # visar det dolda ordet som stjärnan.
     försök = 7               #antal bokstäver man kan gissa fel innan man förlorat.
     fel_gissningar = []          #alla bokstäver i en lista som fylls på medans man kör genom .append
-    print(f"Du ska gisse ett ord på {len(hemligt_ord)} bokstäver\n------------------------------------\n")
+    print(f"Du ska gisse ett ord på {len(hemligt_ord)} bokstäver\n------------------------------------\n")   #printar ut hur många tecken det är i ordet
 
-    while försök > 0 and "*" in dolt_ord:
-        print("".join(dolt_ord))
-        print(f"Antal försök: {försök}")
-        print(f"Felgissningar: {fel_gissningar}")
+    while försök > 0 and "*" in dolt_ord:      #En loop som är igång så länge som försök är över 0 eller ifall det finns * i dolt_ord
+        print("".join(dolt_ord))   # Detta binder ihop alla delar i "dolt_ord"
+        print(f"Antal försök: {försök}")   #visar antalet försök
+        print(f"Felgissningar: {fel_gissningar}")   #visar alla misslyckade gissningar
        
-        gissning = input("Gissa en bokstav: ").lower()
+        gissning = input("Gissa en bokstav: ").lower()   #visar det användaren skriver och sparar det i bara små bokstäver
         print("--------------------\n")
        
         if len(gissning) != 1 or gissning not in alfabet:
