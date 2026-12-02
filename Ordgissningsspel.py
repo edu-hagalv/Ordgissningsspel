@@ -1,4 +1,5 @@
 import random as rand
+
 ord_ = ["yxa", "kameleont", "jazzmusik", "yoghurt", "lyx", "fotboll"
     "vederkvickelse", "oförvitlig", "obskyr", "förnumstig", "vederstygglig",
     "kontradiktion", "ambivalent", "prokrastinera", "perplex", "prekär",
@@ -19,7 +20,7 @@ ord_ = ["yxa", "kameleont", "jazzmusik", "yoghurt", "lyx", "fotboll"
     "vidskeplig", "obarmhärtig", "förbehållslös", "oförtruten", "oupphörlig",
     "tillförlitlighet", "genmäle", "förvillelse", "illavarslande", "anspråkslös",
     "beskaffenhet", "tillmötesgående", "förutsättningslös", "motsägelsefull",
-    "omvälvande", "ofrånkomlig", "förkovra", "eftertanke", "svårbegriplig"]   #alla ord som kan dyka upp i en lista
+    "omvälvande", "ofrånkomlig", "förkovra", "eftertanke", "svårbegriplig",]   #alla ord som kan dyka upp i en lista
 
 spela_igen = "ja"      #variabel för att spela igen
 alfabet = "abcdefghijklmnopqrstuvwxyzåäö"     # alla bokstäver som kan användas
