@@ -39,21 +39,32 @@ while spela_igen == "ja":   # skapar en loop där man kan spela igen så länge 
         gissning = input("Gissa en bokstav: ").lower()   #visar det användaren skriver och sparar det i bara små bokstäver
         print("--------------------\n")
        
+        
+      # Kontrollerar att spelaren bara skriver in en giltig bokstav.
         if len(gissning) != 1 or gissning not in alfabet:
             print("Felmeddelande! Försök vänligen igen: ")
+
+        # Kontrollerar om spelaren redan har gissat på bokstaven.
         elif gissning in fel_gissningar or gissning in dolt_ord:
             print("Du har redan gissat på den bokstaven!\n")
-        elif gissning in hemligt_ord:
-            for i in range(len(hemligt_ord)):
-                if hemligt_ord[i] == gissning:
-                    dolt_ord[i] = gissning
-        else:
-            fel_gissningar.append(gissning)
-            försök = försök - 1
 
+        # Kontrollerar om bokstaven finns i det hemliga ordet.
+        elif gissning in hemligt_ord:
+            # Går igenom varje position i det hemliga ordet.
+            for i in range(len(hemligt_ord)):
+                # Om bokstaven finns på den aktuella positionen visas den.
+                if hemligt_ord[i] == gissning:
+                    dolt_ord[i] = gissning  # Byter ut stjärnan mot den rätta bokstaven.
+
+        else:
+            fel_gissningar.append(gissning)  # Lägger till den felaktiga bokstaven i listan.
+            försök = försök - 1  # Minskar antalet försök med ett.
+
+    # Kontrollerar om spelaren har lyckats gissa hela ordet.
     if "*" not in dolt_ord:
         print(f"Grattis, du vann! Ordet var: {hemligt_ord}\n")
     else:
         print(f"Du förlorade! Ordet var: {hemligt_ord}\n")
 
+    # Frågar spelaren om den vill starta ett nytt spel.
     spela_igen = input("Vill du spela igen? (ja/nej): ").lower()
