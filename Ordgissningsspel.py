@@ -22,6 +22,7 @@ ord_ = ["yxa", "kameleont", "jazzmusik", "yoghurt", "lyx", "fotboll"
     "beskaffenhet", "tillmötesgående", "förutsättningslös", "motsägelsefull",
     "omvälvande", "ofrånkomlig", "förkovra", "eftertanke", "svårbegriplig",]   #alla ord som kan dyka upp i en lista
 
+val = ["ja", "nej"] 
 spela_igen = "ja"      #variabel för att spela igen
 alfabet = "abcdefghijklmnopqrstuvwxyzåäö"     # alla bokstäver som kan användas
 
@@ -69,3 +70,5 @@ while spela_igen == "ja":   # skapar en loop där man kan spela igen så länge 
 
     # Frågar spelaren om den vill starta ett nytt spel.
     spela_igen = input("Vill du spela igen? (ja/nej): ").lower()
+    while spela_igen not in val:
+        spela_igen = input("Vill du spela igen? (ja/nej): ").lower()
