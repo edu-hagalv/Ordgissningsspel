@@ -31,7 +31,7 @@ while spela_igen == "ja":   # skapar en loop där man kan spela igen så länge 
     dolt_ord = ["*"] * len(hemligt_ord)  # visar det dolda ordet som stjärnan.
     försök = 7               #antal bokstäver man kan gissa fel innan man förlorat.
     fel_gissningar = []         #alla bokstäver i en lista som fylls på medans man kör genom .append
-    print(f"Du ska gisse ett ord på {len(hemligt_ord)} bokstäver\n------------------------------------\n")   #printar ut hur många tecken det är i ordet
+    print(f"Du ska gissa ett ord på {len(hemligt_ord)} bokstäver\n------------------------------------\n")   #printar ut hur många tecken det är i ordet
 
     while försök > 0 and "*" in dolt_ord:      #En loop som är igång så länge som försök är över 0 eller ifall det finns * i dolt_ord
         print("".join(dolt_ord))   # Detta binder ihop alla delar i "dolt_ord"
@@ -44,7 +44,7 @@ while spela_igen == "ja":   # skapar en loop där man kan spela igen så länge 
         
       # Kontrollerar att spelaren bara skriver in en giltig bokstav.
         if len(gissning) != 1 or gissning not in alfabet:
-            print("Felmeddelande! Försök vänligen igen: ")
+            print("Ogiltig input! Försök vänligen igen: ")
 
         # Kontrollerar om spelaren redan har gissat på bokstaven.
         elif gissning in fel_gissningar or gissning in dolt_ord:
@@ -70,5 +70,5 @@ while spela_igen == "ja":   # skapar en loop där man kan spela igen så länge 
 
     # Frågar spelaren om den vill starta ett nytt spel.
     spela_igen = input("Vill du spela igen? (ja/nej): ").lower()
-    while spela_igen not in val:
-        spela_igen = input("\nVill du spela igen? (ja/nej): ").lower()
+    while spela_igen not in val:         # en loop för ifall användaren skriver in en fel input
+        spela_igen = input("\nVill du spela igen? (ja/nej): ").lower()   #ställer frågan så länge while-loopen är aktiv
