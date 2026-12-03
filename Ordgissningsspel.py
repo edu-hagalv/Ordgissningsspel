@@ -30,7 +30,7 @@ while spela_igen == "ja":   # skapar en loop där man kan spela igen så länge 
     hemligt_ord = rand.choice(ord_)    # Väljer ut ett slumpmäsigt ord från listan ovanför.
     dolt_ord = ["*"] * len(hemligt_ord)  # visar det dolda ordet som stjärnan.
     försök = 7               #antal bokstäver man kan gissa fel innan man förlorat.
-    fel_gissningar = []          #alla bokstäver i en lista som fylls på medans man kör genom .append
+    fel_gissningar = []         #alla bokstäver i en lista som fylls på medans man kör genom .append
     print(f"Du ska gisse ett ord på {len(hemligt_ord)} bokstäver\n------------------------------------\n")   #printar ut hur många tecken det är i ordet
 
     while försök > 0 and "*" in dolt_ord:      #En loop som är igång så länge som försök är över 0 eller ifall det finns * i dolt_ord
@@ -71,4 +71,4 @@ while spela_igen == "ja":   # skapar en loop där man kan spela igen så länge 
     # Frågar spelaren om den vill starta ett nytt spel.
     spela_igen = input("Vill du spela igen? (ja/nej): ").lower()
     while spela_igen not in val:
-        spela_igen = input("Vill du spela igen? (ja/nej): ").lower()
+        spela_igen = input("\nVill du spela igen? (ja/nej): ").lower()
